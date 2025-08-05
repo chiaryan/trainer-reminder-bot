@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    // "outDir": "./build",
+    "module": "nodenext",
+    "allowJs": true,
+    "lib": [],
+    "target": "esnext",
+    "types": ["node"],
+    "skipLibCheck": true
+  },
+//   "include": ["./src/**/*", "./index.ts"],
+  // "exclude": ["node_modules"]
+}

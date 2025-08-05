@@ -1,0 +1,27 @@
+{
+  "name": "typescript-node",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.11.0",
+  "devDependencies": {
+    "@types/node": "^24.0.15",
+    "@types/qrcode": "^1.5.5"
+  },
+  "dependencies": {
+    "@googleapis/calendar": "^11.0.1",
+    "@neoxr/wb": "^5.10.13",
+    "baileys": "^6.7.18",
+    "dotenv": "^17.2.1",
+    "long": "^5.3.2",
+    "pino": "^9.7.0",
+    "pino-pretty": "^13.1.1",
+    "qrcode": "^1.5.4"
+  }
+}

@@ -1,0 +1,6 @@
+.devcontainer/
+cred/
+node_modules/
+data.db
+*.js
+.env
